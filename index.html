@@ -4524,8 +4524,768 @@
             </section>
 
             <!-- Phần 4: So sánh giấy phép -->
-            <section>
+            <section data-background-gradient="linear-gradient(45deg, #1a73e8, #174ea6, #0d47a1)"
+                class="pricing-section">
+                <h2 class="r-fit-text pricing-title fragment fade-down">Google Workspace Plans</h2>
+                <p class="pricing-subtitle fragment fade-up">Choose the perfect plan for your organization</p>
+
+                <div class="pricing-grid">
+                    <!-- Business Plans -->
+                    <div class="pricing-category fragment fade-right" data-fragment-index="1">
+                        <div class="category-header">
+                            <i class="fas fa-briefcase"></i>
+                            <h3>Business Plans</h3>
+                        </div>
+                        <div class="price-cards">
+                            <div class="price-item popular fragment fade-up" data-fragment-index="2">
+                                <div class="popular-badge">Most Popular</div>
+                                <h4>Business Standard</h4>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">14</span>
+                                    <span class="period">/user/month</span>
+                                </div>
+                                <ul class="features">
+                                    <li><i class="fas fa-check"></i> Custom business email</li>
+                                    <li><i class="fas fa-check"></i> 2TB cloud storage</li>
+                                    <li><i class="fas fa-check"></i> Security and management controls</li>
+                                    <li><i class="fas fa-check"></i> Standard Support</li>
+                                </ul>
+                                <div class="price-footer">
+                                    <button class="learn-more">Learn More</button>
+                                </div>
+                            </div>
+                            <div class="price-item premium fragment fade-up" data-fragment-index="3">
+                                <h4>Business Plus</h4>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">22</span>
+                                    <span class="period">/user/month</span>
+                                </div>
+                                <ul class="features">
+                                    <li><i class="fas fa-check"></i> Enhanced security</li>
+                                    <li><i class="fas fa-check"></i> 5TB cloud storage</li>
+                                    <li><i class="fas fa-check"></i> Advanced endpoint management</li>
+                                    <li><i class="fas fa-check"></i> eDiscovery, auditing</li>
+                                </ul>
+                                <div class="price-footer">
+                                    <button class="learn-more premium">Learn More</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enterprise Plans -->
+                    <div class="pricing-category fragment fade-left" data-fragment-index="4">
+                        <div class="category-header">
+                            <i class="fas fa-building"></i>
+                            <h3>Enterprise Solutions</h3>
+                        </div>
+                        <div class="price-cards">
+                            <div class="price-item enterprise fragment fade-up" data-fragment-index="5">
+                                <h4>Enterprise Standard</h4>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">27</span>
+                                    <span class="period">/user/month</span>
+                                </div>
+                                <ul class="features">
+                                    <li><i class="fas fa-check"></i> Advanced security controls</li>
+                                    <li><i class="fas fa-check"></i> Unlimited storage</li>
+                                    <li><i class="fas fa-check"></i> Data loss prevention</li>
+                                    <li><i class="fas fa-check"></i> Enterprise Support</li>
+                                </ul>
+                                <div class="price-footer">
+                                    <button class="learn-more enterprise">Contact Sales</button>
+                                </div>
+                            </div>
+                            <div class="price-item enterprise-plus fragment fade-up" data-fragment-index="6">
+                                <div class="enterprise-badge">Advanced Features</div>
+                                <h4>Enterprise Plus</h4>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">35</span>
+                                    <span class="period">/user/month</span>
+                                </div>
+                                <ul class="features">
+                                    <li><i class="fas fa-check"></i> Advanced enterprise controls</li>
+                                    <li><i class="fas fa-check"></i> Unlimited storage</li>
+                                    <li><i class="fas fa-check"></i> Advanced security center</li>
+                                    <li><i class="fas fa-check"></i> Premium Support 24/7</li>
+                                </ul>
+                                <div class="price-footer">
+                                    <button class="learn-more enterprise-plus">Contact Sales</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-footer fragment fade-up" data-fragment-index="7">
+                    <div class="compare-plans">
+                        <i class="fas fa-table"></i>
+                        <span>Compare all features</span>
+                    </div>
+                </div>
             </section>
+
+            <style>
+                .pricing-section {
+                    padding: 2rem;
+                }
+
+                .pricing-title {
+                    color: white;
+                    font-size: 3.5em !important;
+                    margin-bottom: 0.5em;
+                    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+                }
+
+                .pricing-subtitle {
+                    color: rgba(255, 255, 255, 0.9);
+                    font-size: 1.5em;
+                    margin-bottom: 2em;
+                    text-align: center;
+                }
+
+                .pricing-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+                    gap: 2rem;
+                    max-width: 1800px;
+                    margin: 0 auto;
+                }
+
+                .pricing-category {
+                    background: rgba(255, 255, 255, 0.05);
+                    border-radius: 20px;
+                    padding: 2rem;
+                    backdrop-filter: blur(10px);
+                    border: 1px solid rgba(255, 255, 255, 0.1);
+                }
+
+                .category-header {
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    margin-bottom: 2rem;
+                }
+
+                .category-header i {
+                    font-size: 2em;
+                    color: #4CAF50;
+                }
+
+                .category-header h3 {
+                    color: white;
+                    font-size: 1.8em;
+                    margin: 0;
+                }
+
+                .price-cards {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 1.5rem;
+                }
+
+                .price-item {
+                    background: rgba(255, 255, 255, 0.1);
+                    border-radius: 15px;
+                    padding: 2rem;
+                    position: relative;
+                    transition: all 0.3s ease;
+                    border: 1px solid rgba(255, 255, 255, 0.1);
+                }
+
+                .price-item:hover {
+                    transform: translateY(-10px);
+                    background: rgba(255, 255, 255, 0.15);
+                    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+                }
+
+                .popular-badge,
+                .enterprise-badge {
+                    position: absolute;
+                    top: -12px;
+                    right: -12px;
+                    background: #4CAF50;
+                    color: white;
+                    padding: 0.5em 1em;
+                    border-radius: 20px;
+                    font-size: 0.9em;
+                    font-weight: bold;
+                    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+                }
+
+                .enterprise-badge {
+                    background: #1a73e8;
+                    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+                }
+
+                .price-item h4 {
+                    color: white;
+                    font-size: 1.4em;
+                    margin: 0 0 1rem 0;
+                }
+
+                .price {
+                    color: white;
+                    margin: 1.5rem 0;
+                    display: flex;
+                    align-items: baseline;
+                }
+
+                .price .currency {
+                    font-size: 1.5em;
+                    margin-right: 0.2em;
+                }
+
+                .price .amount {
+                    font-size: 3em;
+                    font-weight: bold;
+                }
+
+                .price .period {
+                    color: rgba(255, 255, 255, 0.7);
+                    margin-left: 0.5em;
+                }
+
+                .features {
+                    list-style: none;
+                    padding: 0;
+                    margin: 1.5rem 0;
+                }
+
+                .features li {
+                    color: rgba(255, 255, 255, 0.9);
+                    margin: 0.8em 0;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.8em;
+                }
+
+                .features li i {
+                    color: #4CAF50;
+                    font-size: 1.1em;
+                }
+
+                .price-footer {
+                    margin-top: 2rem;
+                }
+
+                .learn-more {
+                    width: 100%;
+                    padding: 1em;
+                    border: none;
+                    border-radius: 10px;
+                    background: #4CAF50;
+                    color: white;
+                    font-size: 1em;
+                    font-weight: bold;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                }
+
+                .learn-more:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+                }
+
+                .learn-more.premium {
+                    background: #9C27B0;
+                }
+
+                .learn-more.premium:hover {
+                    box-shadow: 0 5px 15px rgba(156, 39, 176, 0.4);
+                }
+
+                .learn-more.enterprise {
+                    background: #1a73e8;
+                }
+
+                .learn-more.enterprise:hover {
+                    box-shadow: 0 5px 15px rgba(26, 115, 232, 0.4);
+                }
+
+                .learn-more.enterprise-plus {
+                    background: #3f51b5;
+                }
+
+                .learn-more.enterprise-plus:hover {
+                    box-shadow: 0 5px 15px rgba(63, 81, 181, 0.4);
+                }
+
+                .pricing-footer {
+                    margin-top: 3rem;
+                    text-align: center;
+                }
+
+                .compare-plans {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 0.8em;
+                    color: white;
+                    font-size: 1.2em;
+                    cursor: pointer;
+                    padding: 1em 2em;
+                    border-radius: 30px;
+                    background: rgba(255, 255, 255, 0.1);
+                    transition: all 0.3s ease;
+                }
+
+                .compare-plans:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: translateY(-2px);
+                }
+
+                @media (max-width: 768px) {
+                    .pricing-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .price-cards {
+                        grid-template-columns: 1fr;
+                    }
+                }
+            </style>
+
+            <!-- Slide: Detailed Plan Comparison -->
+            <section class="comparison-section"
+                data-background-gradient="linear-gradient(45deg, #0d47a1, #1a237e, #311b92)">
+                <h2 class="r-fit-text comparison-title fragment fade-down">Google Workspace Plans Comparison</h2>
+                <p class="comparison-subtitle fragment fade-up">Detailed pricing and features across all plans</p>
+
+                <div class="comparison-container fragment fade-up" data-fragment-index="1">
+                    <div class="plan-categories">
+                        <!-- Category Tabs -->
+                        <div class="category-tabs">
+                            <button class="category-tab active" data-category="workspace">
+                                <i class="fas fa-briefcase"></i>
+                                Workspace
+                            </button>
+                            <button class="category-tab" data-category="enterprise">
+                                <i class="fas fa-building"></i>
+                                Enterprise
+                            </button>
+                            <button class="category-tab" data-category="education">
+                                <i class="fas fa-graduation-cap"></i>
+                                Education
+                            </button>
+                            <button class="category-tab" data-category="additional">
+                                <i class="fas fa-plus-circle"></i>
+                                Additional Services
+                            </button>
+                        </div>
+
+                        <!-- Comparison Table -->
+                        <div class="comparison-table-wrapper">
+                            <table class="comparison-table">
+                                <thead>
+                                    <tr>
+                                        <th>Plan Type</th>
+                                        <th>Price (USD/month)</th>
+                                        <th>Storage</th>
+                                        <th>Key Features</th>
+                                        <th>Best For</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="workspace-plans active">
+                                    <tr class="highlight-row">
+                                        <td>Business Starter</td>
+                                        <td><span class="price">$7.00</span></td>
+                                        <td>30GB</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Business email</li>
+                                                <li><i class="fas fa-check"></i> Video meetings</li>
+                                                <li><i class="fas fa-check"></i> Team messaging</li>
+                                            </ul>
+                                        </td>
+                                        <td>Small businesses</td>
+                                    </tr>
+                                    <tr class="premium-row">
+                                        <td>Business Standard</td>
+                                        <td><span class="price">$14.00</span></td>
+                                        <td>2TB</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> All Starter features</li>
+                                                <li><i class="fas fa-check"></i> Advanced video meetings</li>
+                                                <li><i class="fas fa-check"></i> Cloud storage</li>
+                                            </ul>
+                                        </td>
+                                        <td>Growing businesses</td>
+                                    </tr>
+                                    <tr class="premium-row">
+                                        <td>Business Plus</td>
+                                        <td><span class="price">$22.00</span></td>
+                                        <td>5TB</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Enhanced security</li>
+                                                <li><i class="fas fa-check"></i> Advanced admin controls</li>
+                                                <li><i class="fas fa-check"></i> eDiscovery</li>
+                                            </ul>
+                                        </td>
+                                        <td>Large organizations</td>
+                                    </tr>
+                                </tbody>
+                                <!-- Enterprise Plans -->
+                                <tbody class="enterprise-plans">
+                                    <tr class="enterprise-row">
+                                        <td>Enterprise Essentials</td>
+                                        <td><span class="price">$10.00</span></td>
+                                        <td>Unlimited</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Basic enterprise features</li>
+                                                <li><i class="fas fa-check"></i> Core security controls</li>
+                                                <li><i class="fas fa-check"></i> Standard support</li>
+                                            </ul>
+                                        </td>
+                                        <td>Small enterprise</td>
+                                    </tr>
+                                    <tr class="enterprise-row">
+                                        <td>Enterprise Essentials Plus</td>
+                                        <td><span class="price">$20.00</span></td>
+                                        <td>Unlimited</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Advanced security</li>
+                                                <li><i class="fas fa-check"></i> Enhanced controls</li>
+                                                <li><i class="fas fa-check"></i> Priority support</li>
+                                            </ul>
+                                        </td>
+                                        <td>Mid-size enterprise</td>
+                                    </tr>
+                                    <tr class="enterprise-row">
+                                        <td>Enterprise Plus</td>
+                                        <td><span class="price">$35.00</span></td>
+                                        <td>Unlimited</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Advanced security center</li>
+                                                <li><i class="fas fa-check"></i> Full enterprise controls</li>
+                                                <li><i class="fas fa-check"></i> 24/7 Premium support</li>
+                                            </ul>
+                                        </td>
+                                        <td>Large enterprise</td>
+                                    </tr>
+                                </tbody>
+
+                                <!-- Education Plans -->
+                                <tbody class="education-plans">
+                                    <tr class="education-row">
+                                        <td>Education Standard</td>
+                                        <td><span class="price">$3.00</span></td>
+                                        <td>100GB</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Education-focused features</li>
+                                                <li><i class="fas fa-check"></i> Basic security</li>
+                                                <li><i class="fas fa-check"></i> Teaching tools</li>
+                                            </ul>
+                                        </td>
+                                        <td>Small institutions</td>
+                                    </tr>
+                                    <tr class="education-row">
+                                        <td>Education Plus</td>
+                                        <td><span class="price">$5.00</span></td>
+                                        <td>Unlimited</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Advanced teaching tools</li>
+                                                <li><i class="fas fa-check"></i> Enhanced security</li>
+                                                <li><i class="fas fa-check"></i> Analytics</li>
+                                            </ul>
+                                        </td>
+                                        <td>Large institutions</td>
+                                    </tr>
+                                    <tr class="education-premium-row">
+                                        <td>Teaching and Learning Upgrade</td>
+                                        <td><span class="price">$48.00</span></td>
+                                        <td>Unlimited</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Advanced teaching features</li>
+                                                <li><i class="fas fa-check"></i> Premium tools</li>
+                                                <li><i class="fas fa-check"></i> Advanced analytics</li>
+                                            </ul>
+                                        </td>
+                                        <td>Premium education</td>
+                                    </tr>
+                                </tbody>
+
+                                <!-- Additional Services -->
+                                <tbody class="additional-plans">
+                                    <tr class="additional-row">
+                                        <td>Cloud Identity Premium</td>
+                                        <td><span class="price">$6.00</span></td>
+                                        <td>N/A</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Identity management</li>
+                                                <li><i class="fas fa-check"></i> Security controls</li>
+                                                <li><i class="fas fa-check"></i> Device management</li>
+                                            </ul>
+                                        </td>
+                                        <td>Identity management</td>
+                                    </tr>
+                                    <tr class="additional-row">
+                                        <td>Google Vault</td>
+                                        <td><span class="price">$5.00</span></td>
+                                        <td>Varies</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Data retention</li>
+                                                <li><i class="fas fa-check"></i> eDiscovery</li>
+                                                <li><i class="fas fa-check"></i> Audit reports</li>
+                                            </ul>
+                                        </td>
+                                        <td>Compliance needs</td>
+                                    </tr>
+                                    <tr class="additional-row">
+                                        <td>AppSheet Enterprise Plus</td>
+                                        <td><span class="price">$20.00</span></td>
+                                        <td>N/A</td>
+                                        <td>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> No-code development</li>
+                                                <li><i class="fas fa-check"></i> Enterprise features</li>
+                                                <li><i class="fas fa-check"></i> Advanced automation</li>
+                                            </ul>
+                                        </td>
+                                        <td>App development</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Feature Highlights -->
+                    <div class="feature-highlights fragment fade-up" data-fragment-index="2">
+                        <div class="highlight-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Security</h4>
+                            <p>Advanced security features across all plans</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-cloud"></i>
+                            <h4>Storage</h4>
+                            <p>Flexible storage options for every need</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-headset"></i>
+                            <h4>Support</h4>
+                            <p>24/7 support for enterprise plans</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <style>
+                .comparison-section {
+                    padding: 2rem;
+                    color: white;
+                }
+
+                .comparison-title {
+                    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+                    margin-bottom: 0.5em;
+                }
+
+                .comparison-subtitle {
+                    color: rgba(255, 255, 255, 0.9);
+                    font-size: 1.2em;
+                    text-align: center;
+                    margin-bottom: 2em;
+                }
+
+                .comparison-container {
+                    max-width: 1800px;
+                    margin: 0 auto;
+                    background: rgba(255, 255, 255, 0.05);
+                    border-radius: 20px;
+                    backdrop-filter: blur(10px);
+                    border: 1px solid rgba(255, 255, 255, 0.1);
+                    padding: 2rem;
+                }
+
+                .category-tabs {
+                    display: flex;
+                    gap: 1rem;
+                    margin-bottom: 2rem;
+                    flex-wrap: wrap;
+                }
+
+                .category-tab {
+                    background: rgba(255, 255, 255, 0.1);
+                    border: none;
+                    color: white;
+                    padding: 1em 2em;
+                    border-radius: 30px;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5em;
+                }
+
+                .category-tab i {
+                    font-size: 1.2em;
+                }
+
+                .category-tab.active {
+                    background: #4CAF50;
+                    box-shadow: 0 0 20px rgba(76, 175, 80, 0.3);
+                }
+
+                .category-tab:hover {
+                    transform: translateY(-2px);
+                    background: rgba(255, 255, 255, 0.2);
+                }
+
+                .comparison-table-wrapper {
+                    overflow-x: auto;
+                    margin: 2rem 0;
+                    border-radius: 15px;
+                    background: rgba(0, 0, 0, 0.2);
+                }
+
+                .comparison-table {
+                    width: 100%;
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    color: white;
+                }
+
+                .comparison-table th {
+                    background: rgba(0, 0, 0, 0.3);
+                    padding: 1.5rem;
+                    text-align: left;
+                    font-size: 1.1em;
+                    position: sticky;
+                    top: 0;
+                }
+
+                .comparison-table td {
+                    padding: 1.5rem;
+                    border-top: 1px solid rgba(255, 255, 255, 0.1);
+                }
+
+                .comparison-table tr:hover {
+                    background: rgba(255, 255, 255, 0.05);
+                }
+
+                .price {
+                    font-size: 1.2em;
+                    font-weight: bold;
+                    color: #4CAF50;
+                }
+
+                .highlight-row {
+                    background: rgba(76, 175, 80, 0.1);
+                }
+
+                .premium-row {
+                    background: rgba(156, 39, 176, 0.1);
+                }
+
+                .enterprise-row {
+                    background: rgba(25, 118, 210, 0.1);
+                }
+
+                .comparison-table ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+                }
+
+                .comparison-table li {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5em;
+                    margin: 0.5em 0;
+                }
+
+                .comparison-table li i {
+                    color: #4CAF50;
+                }
+
+                .feature-highlights {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 2rem;
+                    margin-top: 3rem;
+                }
+
+                .highlight-card {
+                    background: rgba(255, 255, 255, 0.05);
+                    border-radius: 15px;
+                    padding: 2rem;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                }
+
+                .highlight-card:hover {
+                    transform: translateY(-5px);
+                    background: rgba(255, 255, 255, 0.1);
+                }
+
+                .highlight-card i {
+                    font-size: 2em;
+                    color: #4CAF50;
+                    margin-bottom: 1rem;
+                }
+
+                .highlight-card h4 {
+                    margin: 0.5em 0;
+                    color: white;
+                }
+
+                .highlight-card p {
+                    color: rgba(255, 255, 255, 0.8);
+                    margin: 0;
+                }
+
+                @media (max-width: 768px) {
+                    .category-tabs {
+                        flex-direction: column;
+                    }
+
+                    .comparison-table th,
+                    .comparison-table td {
+                        padding: 1rem;
+                    }
+
+                    .feature-highlights {
+                        grid-template-columns: 1fr;
+                    }
+                }
+            </style>
+
+            <script>
+                // Tab switching functionality
+                document.addEventListener('DOMContentLoaded', function () {
+                    const tabs = document.querySelectorAll('.category-tab');
+                    const plans = document.querySelectorAll('.comparison-table tbody');
+
+                    tabs.forEach(tab => {
+                        tab.addEventListener('click', () => {
+                            // Remove active class from all tabs
+                            tabs.forEach(t => t.classList.remove('active'));
+                            // Add active class to clicked tab
+                            tab.classList.add('active');
+
+                            // Hide all plan sections
+                            plans.forEach(p => p.classList.remove('active'));
+                            // Show selected plan section
+                            const category = tab.dataset.category;
+                            document.querySelector(`.${category}-plans`).classList.add('active');
+                        });
+                    });
+                });
+            </script>
         </div>
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.js"></script>
@@ -5506,4 +6266,5 @@
             });
         }
     </script>
+
 </html>
